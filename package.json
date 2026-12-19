@@ -10,11 +10,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pepperhorn/crf-react-music-tools.git"
+    "url": "git+https://github.com/Creative-Ranges-Foundation/crf-react-music-tools.git"
   },
-  "homepage": "https://github.com/pepperhorn/crf-react-music-tools#readme",
+  "homepage": "https://github.com/Creative-Ranges-Foundation/crf-react-music-tools#readme",
   "bugs": {
-    "url": "https://github.com/pepperhorn/crf-react-music-tools/issues"
+    "url": "https://github.com/Creative-Ranges-Foundation/crf-react-music-tools/issues"
   },
   "keywords": [
     "react",
